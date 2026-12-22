@@ -14,3 +14,6 @@
 | 2026-09-08 | Location A       | tillitis-witness-1 UDS            | 149127            | Routine check               |
 | 2026-09-08 | Location B       | tillitis-witness-1 Backup TKey    | 149188            | Routine check               |
 | 2026-09-08 | Location C       | tillitis-witness-1 USS backup     | 149136            | Routine check               |
+| 2026-12-08 | Location A       | tillitis-witness-1 UDS            | 149127            | Routine check               |
+| 2026-12-08 | Location B       | tillitis-witness-1 Backup TKey    | 149190            | Routine check (changed bag) |
+| 2026-12-08 | Location B       | tillitis-witness-1 USS backup     | 149136            | Routine check               |
